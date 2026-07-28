@@ -1,0 +1,76 @@
+.watchlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.watchlist-card {
+  background: var(--bg-stat);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.watchlist-card:hover {
+  border-color: var(--accent-border);
+  box-shadow: var(--shadow);
+}
+
+.wl-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.wl-symbol {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-h);
+  letter-spacing: 0.3px;
+}
+
+.wl-date {
+  font-size: 12px;
+  color: var(--text);
+}
+
+.wl-name {
+  font-size: 14px;
+  color: var(--text);
+}
+
+.wl-target {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.wl-target-label {
+  font-size: 12px;
+  color: var(--text);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.wl-target-value {
+  font-family: var(--mono);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.wl-notes {
+  font-size: 13px;
+  color: var(--text);
+  font-style: italic;
+  padding-top: 4px;
+  border-top: 1px solid var(--border);
+}

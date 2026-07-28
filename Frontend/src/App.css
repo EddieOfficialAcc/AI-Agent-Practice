@@ -1,0 +1,84 @@
+.app-layout {
+  display: flex;
+  width: 100%;
+  min-height: 100svh;
+  box-sizing: border-box;
+}
+
+.orders-page {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 32px 28px;
+  box-sizing: border-box;
+  text-align: left;
+  position: relative;
+}
+
+/* Floating "show sidebar" button — appears when sidebar is hidden */
+.sidebar-show-btn {
+  position: absolute;
+  top: 24px;
+  left: 20px;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: var(--text-h);
+  background: var(--bg-stat);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  z-index: 10;
+  transition: background 0.15s, border-color 0.15s;
+  font-family: var(--sans);
+}
+
+.sidebar-show-btn:hover {
+  background: var(--bg-row-hover);
+  border-color: var(--accent-border);
+}
+
+/* When sidebar is hidden, nudge header content right so it
+   doesn't collide with the floating show button */
+.orders-page.sidebar-closed .orders-header {
+  padding-left: 56px;
+}
+
+/* Loading / error states for the orders table area */
+.orders-state {
+  padding: 48px 24px;
+  text-align: center;
+  font-size: 15px;
+  color: var(--text-m);
+  background: var(--bg-stat);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.orders-state-error {
+  color: #c0392b;
+  border-color: #f5c6cb;
+  background: #fdf0ef;
+}
+
+@media (max-width: 768px) {
+  .orders-page {
+    padding: 20px 16px;
+    gap: 18px;
+  }
+
+  .sidebar-show-btn {
+    top: 14px;
+    left: 12px;
+  }
+
+  .orders-page.sidebar-closed .orders-header {
+    padding-left: 48px;
+  }
+}

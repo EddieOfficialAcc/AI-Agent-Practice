@@ -1,0 +1,102 @@
+// Mock trade orders data (no backend)
+// Replace with a fetch() call to your orders API when the backend is ready.
+
+export const STATUS_OPTIONS = [
+  'All',
+  'Filled',
+  'Pending',
+  'Partial',
+  'Cancelled',
+  'Rejected',
+]
+
+export const STATUS_CLASS = {
+  Filled: 'status-filled',
+  Pending: 'status-pending',
+  Partial: 'status-partial',
+  Cancelled: 'status-cancelled',
+  Rejected: 'status-rejected',
+}
+
+export const mockOrders = [
+  {
+    id: 'TX20260727-0001',
+    symbol: 'AAPL',
+    side: 'Buy',
+    type: 'Market',
+    price: 234.52,
+    quantity: 100,
+    status: 'Filled',
+    time: '2026-07-27 09:31:22',
+  },
+  {
+    id: 'TX20260727-0002',
+    symbol: 'MSFT',
+    side: 'Sell',
+    type: 'Limit',
+    price: 425.18,
+    quantity: 50,
+    status: 'Pending',
+    time: '2026-07-27 09:45:08',
+  },
+  {
+    id: 'TX20260727-0003',
+    symbol: 'GOOGL',
+    side: 'Buy',
+    type: 'Limit',
+    price: 178.34,
+    quantity: 200,
+    status: 'Filled',
+    time: '2026-07-27 10:02:55',
+  },
+  {
+    id: 'TX20260727-0004',
+    symbol: 'TSLA',
+    side: 'Sell',
+    type: 'Market',
+    price: 252.71,
+    quantity: 75,
+    status: 'Cancelled',
+    time: '2026-07-27 10:18:40',
+  },
+  {
+    id: 'TX20260727-0005',
+    symbol: 'NVDA',
+    side: 'Buy',
+    type: 'Limit',
+    price: 124.65,
+    quantity: 300,
+    status: 'Partial',
+    time: '2026-07-27 10:33:12',
+  },
+  {
+    id: 'TX20260727-0006',
+    symbol: 'AMZN',
+    side: 'Sell',
+    type: 'Limit',
+    price: 198.07,
+    quantity: 120,
+    status: 'Filled',
+    time: '2026-07-27 11:05:47',
+  },
+  {
+    id: 'TX20260727-0007',
+    symbol: 'META',
+    side: 'Buy',
+    type: 'Market',
+    price: 542.89,
+    quantity: 40,
+    status: 'Rejected',
+    time: '2026-07-27 11:22:33',
+  },
+  {
+    id: 'TX20260727-0008',
+    symbol: 'NFLX',
+    side: 'Buy',
+    type: 'Limit',
+    price: 685.4,
+    quantity: 25,
+    status: 'Pending',
+    time: '2026-07-27 13:48:19',
+  },
+]

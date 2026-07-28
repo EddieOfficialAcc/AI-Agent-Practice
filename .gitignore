@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# MySQL local data
+mysql-data/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,27 @@
+.sector-tag {
+  display: inline-block;
+  padding: 3px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 12px;
+  color: #1d4ed8;
+  background: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+}
+
+.pnl-positive {
+  color: #15803d;
+  font-weight: 600;
+}
+
+.pnl-negative {
+  color: #b91c1c;
+  font-weight: 600;
+}
+
+.portfolio-table thead th:nth-child(7),
+.portfolio-table thead th:nth-child(8),
+.portfolio-table tbody td:nth-child(7),
+.portfolio-table tbody td:nth-child(8) {
+  text-align: right;
+}
